@@ -13,7 +13,7 @@ int main(int argc, char *argv[])
 		fprintf(stderr, "%s\n", dlerror());
 		return EXIT_FAILURE;
 	}
-	int (*f)(void) = dlsym(handle, "lib_func");
+	int (*f)(void) = dlsym(handle, "lib_func1");
 	if (f == NULL) {
 		fprintf(stderr, "Could not find lib_func: %s\n", dlerror());
 		return EXIT_FAILURE;

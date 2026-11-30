@@ -1,4 +1,4 @@
-CFLAGS = -g -Wall -std=c2x
+CFLAGS = -g -Wall
 
 wqueue: wqueue.o
 	gcc wqueue.o -o wqueue -rdynamic

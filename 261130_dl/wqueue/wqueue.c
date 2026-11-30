@@ -48,8 +48,10 @@ static void user_insert(char *name)
  */
 static void user_answer(char *unused)
 {
-	if (queue.next == &queue)
+	if (queue.next == &queue) {
 		printf("Fila vazia\n");
+		return;
+	}
 	struct user *p = queue.prev;
 	p->prev->next = p->next;
 	p->next->prev = p->prev;
@@ -136,7 +138,7 @@ static void *handle;
 
 static void command_new(char *lib)
 {
-	void *handle = dlopen(lib, RTLD_LAZY);
+	handle = dlopen(lib, RTLD_LAZY);
 	if (handle == NULL) {
 		fprintf(stderr, "%s\n", dlerror());
 		return;

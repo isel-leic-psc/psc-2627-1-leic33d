@@ -1,5 +1,5 @@
-libfind.so: find_user.o
-	gcc -shared find_user.o -o libfind.so
+librm.so: rm_user.o
+	gcc -shared rm_user.o -o librm.so
 
-find_user.o: find_user.c
-	gcc -c -fpic find_user.c
+rm_user.o: rm_user.c
+	gcc -c -fpic rm_user.c
