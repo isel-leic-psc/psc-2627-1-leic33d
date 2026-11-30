@@ -1,0 +1,5 @@
+libfind.so: find_user.o
+	gcc -shared find_user.o -o libfind.so
+
+find_user.o: find_user.c
+	gcc -c -fpic find_user.c

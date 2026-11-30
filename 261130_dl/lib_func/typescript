@@ -1,0 +1,1254 @@
+Script started on 2025-12-02 20:28:51+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="63" LINES="24"]
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ dflsusb -l /usr/lib/x86_64-linux-gnu[C[C[C[C[C[C[C[C[C[C[C[Cusb[K^C[?2004l[?2004h[?2004l
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ls -l
+[?2004ltotal 28
+-rwxrwxr-x 1 ezequiel ezequiel 16240 dez  2 20:26 [0m[01;32ma.out[0m
+-rw-r--r-- 1 ezequiel ezequiel    84 jan 11  2021 lib_func.c
+-rw-rw-r-- 1 ezequiel ezequiel  1560 dez  2 20:28 lib_func.o
+-rw-r--r-- 1 ezequiel ezequiel   681 dez  2 20:22 main.c
+-rw-rw-r-- 1 ezequiel ezequiel     0 dez  2 20:28 typescript
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ gc [Kc -shared lib_func.o -o libdemo.so
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ls -al
+[?2004ltotal 52
+drwxrwxr-x 2 ezequiel ezequiel  4096 dez  2 20:29 [0m[01;34m.[0m
+drwxrwxr-x 4 ezequiel ezequiel  4096 dez  2 19:09 [01;34m..[0m
+-rwxrwxr-x 1 ezequiel ezequiel 16240 dez  2 20:26 [01;32ma.out[0m
+-rwxrwxr-x 1 ezequiel ezequiel 15552 dez  2 20:29 [01;32mlibdemo.so[0m
+-rw-r--r-- 1 ezequiel ezequiel    84 jan 11  2021 lib_func.c
+-rw-rw-r-- 1 ezequiel ezequiel  1560 dez  2 20:28 lib_func.o
+-rw-r--r-- 1 ezequiel ezequiel   681 dez  2 20:22 main.c
+-rw-rw-r-- 1 ezequiel ezequiel     0 dez  2 20:28 typescript
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ls -algcc -shared lib_func.o -o libdemo.so[C[C[C[C[C[C[C[C[C[Cls -l[K[3Pdflsusb -l /usr/lib/x86_64-linux-gnu/libcsv*[C[C[C[C[C[C[C[C[C[C./main.elf [K[2@ldd [C[C[C[C[C[C[C[C[C^C[?2004l[?2004h[?2004l
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ./a.out libdemo.so 
+[?2004lCalling lib_func
+Executing lib_func
+lib_func returned 77
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ./a.out libdemo.so [C[C[C[C[C[C[C[C[C[Cls -al[Kgcc -shared lib_func.o -o libdemo.so[C[C[C[C[C[C[C[C[C[Cls -l[K[K[K[K[K[Kgcc -g main.c 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ./a.out lii[Kbdemo.so 
+[?2004lCalling lib_func
+Executing lib_func
+lib_func returned 77
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ./a.out libdemo.so [1@i[1@n[1@s[1@i[1@g[2@ht[1@ 
+[?2004lusage: /home/ezequiel/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func/a.out libXXX.so
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ insight ./a.out libdemo.so [C[1@ [1@-[1@-[1@a[1@r[1@g[1@s
+[?2004lCalling lib_func
+Executing lib_func
+Calling lib_func
+Executing lib_func
+Calling lib_func
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ ls -l
+[?2004ltotal 48
+-rwxrwxr-x 1 ezequiel ezequiel 19184 dez  2 20:31 [0m[01;32ma.out[0m
+-rwxrwxr-x 1 ezequiel ezequiel 15552 dez  2 20:29 [01;32mlibdemo.so[0m
+-rw-r--r-- 1 ezequiel ezequiel    84 jan 11  2021 lib_func.c
+-rw-rw-r-- 1 ezequiel ezequiel  1560 dez  2 20:28 lib_func.o
+-rw-r--r-- 1 ezequiel ezequiel   681 dez  2 20:22 main.c
+-rw-rw-r-- 1 ezequiel ezequiel     0 dez  2 20:28 typescript
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/lib_func[01;32mezequiel[00m$ cd ..
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl[01;32mezequiel[00m$ ls -l
+[?2004ltotal 8
+drwxrwxr-x 2 ezequiel ezequiel 4096 dez  2 20:31 [0m[01;34mlib_func[0m
+drwxrwxr-x 2 ezequiel ezequiel 4096 dez  2 20:56 [01;34mwqueue[0m
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl[01;32mezequiel[00m$ cd wqueue/
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ ls -l
+[?2004ltotal 16
+-rw-r--r-- 1 ezequiel ezequiel  148 dez  2 19:10 makefile
+-rw-r--r-- 1 ezequiel ezequiel   96 dez  2  2024 user.h
+-rw-r--r-- 1 ezequiel ezequiel 4750 dez  2 20:56 wqueue.c
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ cat makefile 
+[?2004lCFLAGS = -g -Wall -std=c2x
+
+wqueue: wqueue.o
+	gcc wqueue.o -ldl -o wqueue
+
+wqueue.o: wqueue.c
+	gcc -c $(CFLAGS) wqueue.c
+
+clean:
+	rm -rf *.o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -ldl -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -ldl -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ ldd wqueue
+[?2004l	linux-vdso.so.1 (0x00007ffe28361000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000767a16800000)
+	/lib64/ld-linux-x86-64.so.2 (0x0000767a16af0000)
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ nm wqueue
+[?2004l000000000000038c r __abi_tag
+0000000000004028 B __bss_start
+0000000000001664 T command_execute
+00000000000015f3 T command_insert
+00000000000016ba T command_list
+0000000000001717 t command_new
+0000000000004070 b commands
+0000000000004068 b completed.0
+                 w __cxa_finalize@GLIBC_2.2.5
+0000000000004000 D __data_start
+0000000000004000 W data_start
+0000000000001270 t deregister_tm_clones
+                 U dlclose@GLIBC_2.34
+                 U dlerror@GLIBC_2.34
+                 U dlopen@GLIBC_2.34
+                 U dlsym@GLIBC_2.34
+00000000000012e0 t __do_global_dtors_aux
+0000000000003d48 d __do_global_dtors_aux_fini_array_entry
+0000000000004008 D __dso_handle
+0000000000003d50 d _DYNAMIC
+0000000000004028 D _edata
+0000000000004080 B _end
+                 U exit@GLIBC_2.2.5
+                 U fgets@GLIBC_2.2.5
+0000000000001ac8 T _fini
+                 U fprintf@GLIBC_2.2.5
+0000000000001320 t frame_dummy
+0000000000003d40 d __frame_dummy_init_array_entry
+0000000000002398 r __FRAME_END__
+                 U free@GLIBC_2.2.5
+                 U fwrite@GLIBC_2.2.5
+0000000000003f40 d _GLOBAL_OFFSET_TABLE_
+                 w __gmon_start__
+000000000000215c r __GNU_EH_FRAME_HDR
+0000000000004078 b handle
+0000000000001000 T _init
+0000000000002000 R _IO_stdin_used
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+000000000000186d T leave_program
+                 U __libc_start_main@GLIBC_2.34
+0000000000001954 T main
+                 U malloc@GLIBC_2.2.5
+                 U printf@GLIBC_2.2.5
+                 U putchar@GLIBC_2.2.5
+                 U puts@GLIBC_2.2.5
+0000000000004010 D queue
+00000000000012a0 t register_tm_clones
+0000000000001240 T _start
+0000000000004060 B stderr@GLIBC_2.2.5
+0000000000004040 B stdin@GLIBC_2.2.5
+                 U strcmp@GLIBC_2.2.5
+                 U strdup@GLIBC_2.2.5
+                 U strtok@GLIBC_2.2.5
+0000000000004028 D __TMC_END__
+0000000000001406 t user_answer
+0000000000001329 t user_insert
+000000000000156b t user_print
+00000000000014a6 t user_remove
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ nm wqueue | grep dlopen
+[?2004l                 U [01;31m[Kdlopen[m[K@GLIBC_2.34
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ ls -l
+[?2004ltotal 56
+-rw-r--r-- 1 ezequiel ezequiel   143 dez  2 20:59 makefile
+-rw-r--r-- 1 ezequiel ezequiel    96 dez  2  2024 user.h
+-rwxrwxr-x 1 ezequiel ezequiel 22168 dez  2 20:59 [0m[01;32mwqueue[0m
+-rw-r--r-- 1 ezequiel ezequiel  4750 dez  2 20:56 wqueue.c
+-rw-rw-r-- 1 ezequiel ezequiel 14760 dez  2 20:59 wqueue.o
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ ls -l
+[?2004ltotal 60
+-rw-rw-r-- 1 ezequiel ezequiel   112 dez  2 21:20 libfind.so
+-rw-r--r-- 1 ezequiel ezequiel   143 dez  2 20:59 makefile
+-rw-r--r-- 1 ezequiel ezequiel    96 dez  2  2024 user.h
+-rwxrwxr-x 1 ezequiel ezequiel 22168 dez  2 20:59 [0m[01;32mwqueue[0m
+-rw-r--r-- 1 ezequiel ezequiel  4750 dez  2 20:56 wqueue.c
+-rw-rw-r-- 1 ezequiel ezequiel 14760 dez  2 20:59 wqueue.o
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ mv libfind.so makelib
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ ls -l
+[?2004ltotal 60
+-rw-r--r-- 1 ezequiel ezequiel   143 dez  2 20:59 makefile
+-rw-rw-r-- 1 ezequiel ezequiel   112 dez  2 21:20 makelib
+-rw-r--r-- 1 ezequiel ezequiel    96 dez  2  2024 user.h
+-rwxrwxr-x 1 ezequiel ezequiel 22168 dez  2 20:59 [0m[01;32mwqueue[0m
+-rw-r--r-- 1 ezequiel ezequiel  4750 dez  2 20:56 wqueue.c
+-rw-rw-r-- 1 ezequiel ezequiel 14760 dez  2 20:59 wqueue.o
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makef[Klib 
+[?2004lmake: *** No rule to make target 'find_user.c', needed by 'find_user.o'.  Stop.
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makelib 
+[?2004lgcc -fpic find_user.c
+[01m[Kfind_user.c:[m[K In function ‘[01m[Kcommand_function[m[K’:
+[01m[Kfind_user.c:7:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kqueue[m[K’ is a pointer; did you mean to use ‘[01m[K->[m[K’?
+    7 |         for (struct user *p = queue[01;31m[K.[m[Knext; p != &queue; p = p->next) {
+      |                                    [01;31m[K^[m[K
+      |                                    [32m[K->[m[K
+[01m[Kfind_user.c:7:45:[m[K [01;35m[Kwarning: [m[Kcomparison of distinct pointer types lacks a cast
+    7 |         for (struct user *p = queue.next; p [01;35m[K!=[m[K &queue; p = p->next) {
+      |                                             [01;35m[K^~[m[K
+[01m[Kfind_user.c:8:21:[m[K [01;35m[Kwarning: [m[Kimplicit declaration of function ‘[01m[Kstrcmp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-function-declaration-Wimplicit-function-declaration]8;;[m[K]
+    8 |                 if ([01;35m[Kstrcmp[m[K(name, p->name) == 0) {
+      |                     [01;35m[K^~~~~~[m[K
+[01m[Kfind_user.c:2:1:[m[K [01;36m[Knote: [m[Kinclude ‘[01m[K<string.h>[m[K’ or provide a declaration of ‘[01m[Kstrcmp[m[K’
+    1 | #include "user.h"
+  +++ |+[32m[K#include <string.h>[m[K
+    2 | 
+[01m[Kfind_user.c:8:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kname[m[K’ undeclared (first use in this function)
+    8 |                 if (strcmp([01;31m[Kname[m[K, p->name) == 0) {
+      |                            [01;31m[K^~~~[m[K
+[01m[Kfind_user.c:8:28:[m[K [01;36m[Knote: [m[Keach undeclared identifier is reported only once for each function it appears in
+[01m[Kfind_user.c:9:25:[m[K [01;35m[Kwarning: [m[Kimplicit declaration of function ‘[01m[Kprintf[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-function-declaration-Wimplicit-function-declaration]8;;[m[K]
+    9 |                         [01;35m[Kprintf[m[K("%s encontra-se na fila\n");
+      |                         [01;35m[K^~~~~~[m[K
+[01m[Kfind_user.c:2:1:[m[K [01;36m[Knote: [m[Kinclude ‘[01m[K<stdio.h>[m[K’ or provide a declaration of ‘[01m[Kprintf[m[K’
+    1 | #include "user.h"
+  +++ |+[32m[K#include <stdio.h>[m[K
+    2 | 
+[01m[Kfind_user.c:9:25:[m[K [01;35m[Kwarning: [m[Kincompatible implicit declaration of built-in function ‘[01m[Kprintf[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wbuiltin-declaration-mismatch-Wbuiltin-declaration-mismatch]8;;[m[K]
+    9 |                         [01;35m[Kprintf[m[K("%s encontra-se na fila\n");
+      |                         [01;35m[K^~~~~~[m[K
+[01m[Kfind_user.c:9:25:[m[K [01;36m[Knote: [m[Kinclude ‘[01m[K<stdio.h>[m[K’ or provide a declaration of ‘[01m[Kprintf[m[K’
+[01m[Kfind_user.c:9:34:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects a matching ‘[01m[Kchar *[m[K’ argument [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+    9 |                         printf("[01;35m[K%s[m[K encontra-se na fila\n");
+      |                                 [01;35m[K~^[m[K
+      |                                  [01;35m[K|[m[K
+      |                                  [01;35m[Kchar *[m[K
+[01m[Kfind_user.c:13:9:[m[K [01;35m[Kwarning: [m[Kincompatible implicit declaration of built-in function ‘[01m[Kprintf[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wbuiltin-declaration-mismatch-Wbuiltin-declaration-mismatch]8;;[m[K]
+   13 |         [01;35m[Kprintf[m[K("%s não se encontra na fila\n");
+      |         [01;35m[K^~~~~~[m[K
+[01m[Kfind_user.c:13:9:[m[K [01;36m[Knote: [m[Kinclude ‘[01m[K<stdio.h>[m[K’ or provide a declaration of ‘[01m[Kprintf[m[K’
+[01m[Kfind_user.c:13:18:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects a matching ‘[01m[Kchar *[m[K’ argument [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   13 |         printf("[01;35m[K%s[m[K não se encontra na fila\n");
+      |                 [01;35m[K~^[m[K
+      |                  [01;35m[K|[m[K
+      |                  [01;35m[Kchar *[m[K
+make: *** [makelib:5: find_user.o] Error 1
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makelib 
+[?2004lgcc -fpic find_user.c
+[01m[Kfind_user.c:[m[K In function ‘[01m[Kcommand_function[m[K’:
+[01m[Kfind_user.c:8:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kqueue[m[K’ is a pointer; did you mean to use ‘[01m[K->[m[K’?
+    8 |         for (struct user *p = queue[01;31m[K.[m[Knext; p != &queue; p = p->next) {
+      |                                    [01;31m[K^[m[K
+      |                                    [32m[K->[m[K
+[01m[Kfind_user.c:8:45:[m[K [01;35m[Kwarning: [m[Kcomparison of distinct pointer types lacks a cast
+    8 |         for (struct user *p = queue.next; p [01;35m[K!=[m[K &queue; p = p->next) {
+      |                                             [01;35m[K^~[m[K
+[01m[Kfind_user.c:9:21:[m[K [01;35m[Kwarning: [m[Kimplicit declaration of function ‘[01m[Kstrcmp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-function-declaration-Wimplicit-function-declaration]8;;[m[K]
+    9 |                 if ([01;35m[Kstrcmp[m[K(name, p->name) == 0) {
+      |                     [01;35m[K^~~~~~[m[K
+[01m[Kfind_user.c:3:1:[m[K [01;36m[Knote: [m[Kinclude ‘[01m[K<string.h>[m[K’ or provide a declaration of ‘[01m[Kstrcmp[m[K’
+    2 | #include "user.h"
+  +++ |+[32m[K#include <string.h>[m[K
+    3 | 
+[01m[Kfind_user.c:9:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kname[m[K’ undeclared (first use in this function); did you mean ‘[01m[Krename[m[K’?
+    9 |                 if (strcmp([01;31m[Kname[m[K, p->name) == 0) {
+      |                            [01;31m[K^~~~[m[K
+      |                            [32m[Krename[m[K
+[01m[Kfind_user.c:9:28:[m[K [01;36m[Knote: [m[Keach undeclared identifier is reported only once for each function it appears in
+[01m[Kfind_user.c:10:34:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects a matching ‘[01m[Kchar *[m[K’ argument [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   10 |                         printf("[01;35m[K%s[m[K encontra-se na fila\n");
+      |                                 [01;35m[K~^[m[K
+      |                                  [01;35m[K|[m[K
+      |                                  [01;35m[Kchar *[m[K
+[01m[Kfind_user.c:14:18:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects a matching ‘[01m[Kchar *[m[K’ argument [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   14 |         printf("[01;35m[K%s[m[K não se encontra na fila\n");
+      |                 [01;35m[K~^[m[K
+      |                  [01;35m[K|[m[K
+      |                  [01;35m[Kchar *[m[K
+make: *** [makelib:5: find_user.o] Error 1
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makelib 
+[?2004lgcc -fpic find_user.c
+[01m[Kfind_user.c:[m[K In function ‘[01m[Kcommand_function[m[K’:
+[01m[Kfind_user.c:8:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kqueue[m[K’ is a pointer; did you mean to use ‘[01m[K->[m[K’?
+    8 |         for (struct user *p = queue[01;31m[K.[m[Knext; p != &queue; p = p->next) {
+      |                                    [01;31m[K^[m[K
+      |                                    [32m[K->[m[K
+[01m[Kfind_user.c:8:45:[m[K [01;35m[Kwarning: [m[Kcomparison of distinct pointer types lacks a cast
+    8 |         for (struct user *p = queue.next; p [01;35m[K!=[m[K &queue; p = p->next) {
+      |                                             [01;35m[K^~[m[K
+[01m[Kfind_user.c:9:21:[m[K [01;35m[Kwarning: [m[Kimplicit declaration of function ‘[01m[Kstrcmp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-function-declaration-Wimplicit-function-declaration]8;;[m[K]
+    9 |                 if ([01;35m[Kstrcmp[m[K(name, p->name) == 0) {
+      |                     [01;35m[K^~~~~~[m[K
+[01m[Kfind_user.c:3:1:[m[K [01;36m[Knote: [m[Kinclude ‘[01m[K<string.h>[m[K’ or provide a declaration of ‘[01m[Kstrcmp[m[K’
+    2 | #include "user.h"
+  +++ |+[32m[K#include <string.h>[m[K
+    3 | 
+make: *** [makelib:5: find_user.o] Error 1
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makelib 
+[?2004lgcc -fpic find_user.c
+[01m[Kfind_user.c:[m[K In function ‘[01m[Kcommand_function[m[K’:
+[01m[Kfind_user.c:9:21:[m[K [01;35m[Kwarning: [m[Kimplicit declaration of function ‘[01m[Kstrcmp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-function-declaration-Wimplicit-function-declaration]8;;[m[K]
+    9 |                 if ([01;35m[Kstrcmp[m[K(name, p->name) == 0) {
+      |                     [01;35m[K^~~~~~[m[K
+[01m[Kfind_user.c:3:1:[m[K [01;36m[Knote: [m[Kinclude ‘[01m[K<string.h>[m[K’ or provide a declaration of ‘[01m[Kstrcmp[m[K’
+    2 | #include "user.h"
+  +++ |+[32m[K#include <string.h>[m[K
+    3 | 
+/usr/local/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+/usr/local/bin/ld: /tmp/ccvRvXIU.o: in function `command_function':
+find_user.c:(.text+0x13): undefined reference to `queue'
+/usr/local/bin/ld: find_user.c:(.text+0x66): undefined reference to `queue'
+collect2: error: ld returned 1 exit status
+make: *** [makelib:5: find_user.o] Error 1
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makelib 
+[?2004lgcc -fpic find_user.c
+/usr/local/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+/usr/local/bin/ld: /tmp/ccjwwZxm.o: in function `command_function':
+find_user.c:(.text+0x13): undefined reference to `queue'
+/usr/local/bin/ld: find_user.c:(.text+0x66): undefined reference to `queue'
+collect2: error: ld returned 1 exit status
+make: *** [makelib:5: find_user.o] Error 1
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makelib 
+[?2004lgcc -fpic find_user.c
+/usr/local/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+/usr/local/bin/ld: /tmp/ccQJ6MFd.o: in function `command_function':
+find_user.c:(.text+0x13): undefined reference to `queue'
+/usr/local/bin/ld: find_user.c:(.text+0x66): undefined reference to `queue'
+collect2: error: ld returned 1 exit status
+make: *** [makelib:5: find_user.o] Error 1
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -f makelib 
+[?2004lgcc -c -fpic find_user.c
+gcc -shared find_user.o -o libfind.so
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ nm find_user.o
+[?2004l0000000000000000 D command_description
+0000000000000000 T command_function
+0000000000000000 D command_letter
+                 U _GLOBAL_OFFSET_TABLE_
+                 U printf
+                 U queue
+                 U strcmp
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ nm find_user.o[C[C[C[C[C[C[C[C[C[Cmake -f makelib [C[C[C[C[C[C[C[C[C[C[2Pnm find_user.o[C[C[C[C[C[C[C[C[C[Cmake -f makelib [C[C[C[C[C[C[C[C[C[Cls -l[K[K[K[K[K[K
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ ls -l
+[?2004ltotal 84
+-rw-rw-r-- 1 ezequiel ezequiel   439 dez  2 21:23 find_user.c
+-rw-rw-r-- 1 ezequiel ezequiel  2264 dez  2 21:24 find_user.o
+-rwxrwxr-x 1 ezequiel ezequiel 15744 dez  2 21:24 [0m[01;32mlibfind.so[0m
+-rw-r--r-- 1 ezequiel ezequiel   143 dez  2 20:59 makefile
+-rw-rw-r-- 1 ezequiel ezequiel   115 dez  2 21:24 makelib
+-rw-r--r-- 1 ezequiel ezequiel    96 dez  2  2024 user.h
+-rwxrwxr-x 1 ezequiel ezequiel 22168 dez  2 20:59 [01;32mwqueue[0m
+-rw-r--r-- 1 ezequiel ezequiel  4750 dez  2 20:56 wqueue.c
+-rw-rw-r-- 1 ezequiel ezequiel 14760 dez  2 20:59 wqueue.o
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ ./wqueue 
+[?2004l> l
+Fila vazia
+> n Ana
+> n Luis
+> l
+1: Ana
+2: Luis
+> h
+n <nome> - Chegada de novo utente
+a        - Atender utente
+l        - Listar fila de espera
+d <nome> - Desistencia de utente
+c <libXXX.so> - Incorporar novo comando
+h        - Listar comandos existentes
+t        - Terminar
+> c libfind.so
+./libfind.so: undefined symbol: queue
+> sair
+> t
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ nm wqueue
+[?2004l000000000000038c r __abi_tag
+0000000000004028 B __bss_start
+0000000000001664 T command_execute
+00000000000015f3 T command_insert
+00000000000016ba T command_list
+0000000000001717 t command_new
+0000000000004070 b commands
+0000000000004068 b completed.0
+                 w __cxa_finalize@GLIBC_2.2.5
+0000000000004000 D __data_start
+0000000000004000 W data_start
+0000000000001270 t deregister_tm_clones
+                 U dlclose@GLIBC_2.34
+                 U dlerror@GLIBC_2.34
+                 U dlopen@GLIBC_2.34
+                 U dlsym@GLIBC_2.34
+00000000000012e0 t __do_global_dtors_aux
+0000000000003d48 d __do_global_dtors_aux_fini_array_entry
+0000000000004008 D __dso_handle
+0000000000003d50 d _DYNAMIC
+0000000000004028 D _edata
+0000000000004080 B _end
+                 U exit@GLIBC_2.2.5
+                 U fgets@GLIBC_2.2.5
+0000000000001ac8 T _fini
+                 U fprintf@GLIBC_2.2.5
+0000000000001320 t frame_dummy
+0000000000003d40 d __frame_dummy_init_array_entry
+0000000000002398 r __FRAME_END__
+                 U free@GLIBC_2.2.5
+                 U fwrite@GLIBC_2.2.5
+0000000000003f40 d _GLOBAL_OFFSET_TABLE_
+                 w __gmon_start__
+000000000000215c r __GNU_EH_FRAME_HDR
+0000000000004078 b handle
+0000000000001000 T _init
+0000000000002000 R _IO_stdin_used
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+000000000000186d T leave_program
+                 U __libc_start_main@GLIBC_2.34
+0000000000001954 T main
+                 U malloc@GLIBC_2.2.5
+                 U printf@GLIBC_2.2.5
+                 U putchar@GLIBC_2.2.5
+                 U puts@GLIBC_2.2.5
+0000000000004010 D queue
+00000000000012a0 t register_tm_clones
+0000000000001240 T _start
+0000000000004060 B stderr@GLIBC_2.2.5
+0000000000004040 B stdin@GLIBC_2.2.5
+                 U strcmp@GLIBC_2.2.5
+                 U strdup@GLIBC_2.2.5
+                 U strtok@GLIBC_2.2.5
+0000000000004028 D __TMC_END__
+0000000000001406 t user_answer
+0000000000001329 t user_insert
+000000000000156b t user_print
+00000000000014a6 t user_remove
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ nm wqueue./wqueue nm wqueue./wqueue [4Pls -lnm find_user.o[C[C[C[C[C[C[C[C[C[Cmake -f makelib [C[C[C[C[C[C[C[C[C[Cls -l[Kmv libfind.so makelib[C[C[C[C[C[C[C[C[C[Cls -l[Knm wqueue | grep dlopen[C[C[C[C[C[C[C[C[C[Cls -l[K[K[K[K[K[Kmake
+[?2004lmake: 'wqueue' is up to date.
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue -rdynamic
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -B[Knm wqueue
+[?2004l000000000000038c r __abi_tag
+0000000000004028 B __bss_start
+0000000000001664 T command_execute
+00000000000015f3 T command_insert
+00000000000016ba T command_list
+0000000000001717 t command_new
+0000000000004070 b commands
+0000000000004068 b completed.0
+                 w __cxa_finalize@GLIBC_2.2.5
+0000000000004000 D __data_start
+0000000000004000 W data_start
+0000000000001270 t deregister_tm_clones
+                 U dlclose@GLIBC_2.34
+                 U dlerror@GLIBC_2.34
+                 U dlopen@GLIBC_2.34
+                 U dlsym@GLIBC_2.34
+00000000000012e0 t __do_global_dtors_aux
+0000000000003d48 d __do_global_dtors_aux_fini_array_entry
+0000000000004008 d __dso_handle
+0000000000003d50 d _DYNAMIC
+0000000000004028 D _edata
+0000000000004080 B _end
+                 U exit@GLIBC_2.2.5
+                 U fgets@GLIBC_2.2.5
+0000000000001ac8 t _fini
+                 U fprintf@GLIBC_2.2.5
+0000000000001320 t frame_dummy
+0000000000003d40 d __frame_dummy_init_array_entry
+0000000000002398 r __FRAME_END__
+                 U free@GLIBC_2.2.5
+                 U fwrite@GLIBC_2.2.5
+0000000000003f40 d _GLOBAL_OFFSET_TABLE_
+                 w __gmon_start__
+000000000000215c r __GNU_EH_FRAME_HDR
+0000000000004078 b handle
+0000000000001000 t _init
+0000000000002000 R _IO_stdin_used
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+000000000000186d T leave_program
+                 U __libc_start_main@GLIBC_2.34
+0000000000001954 T main
+                 U malloc@GLIBC_2.2.5
+                 U printf@GLIBC_2.2.5
+                 U putchar@GLIBC_2.2.5
+                 U puts@GLIBC_2.2.5
+0000000000004010 D queue
+00000000000012a0 t register_tm_clones
+0000000000001240 T _start
+0000000000004060 B stderr@GLIBC_2.2.5
+0000000000004040 B stdin@GLIBC_2.2.5
+                 U strcmp@GLIBC_2.2.5
+                 U strdup@GLIBC_2.2.5
+                 U strtok@GLIBC_2.2.5
+0000000000004028 d __TMC_END__
+0000000000001406 t user_answer
+0000000000001329 t user_insert
+000000000000156b t user_print
+00000000000014a6 t user_remove
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ objdump -h wqueue
+[?2004l
+wqueue:     file format elf64-x86-64
+
+Sections:
+Idx Name          Size      VMA               LMA               File off  Algn
+  0 .interp       0000001c  0000000000000318  0000000000000318  00000318  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.gnu.property 00000030  0000000000000338  0000000000000338  00000338  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .note.gnu.build-id 00000024  0000000000000368  0000000000000368  00000368  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .note.ABI-tag 00000020  000000000000038c  000000000000038c  0000038c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .gnu.hash     0000006c  00000000000003b0  00000000000003b0  000003b0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynsym       00000378  0000000000000420  0000000000000420  00000420  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .dynstr       0000016e  0000000000000798  0000000000000798  00000798  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version  0000004a  0000000000000906  0000000000000906  00000906  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .gnu.version_r 00000030  0000000000000950  0000000000000950  00000950  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rela.dyn     00000120  0000000000000980  0000000000000980  00000980  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .rela.plt     00000180  0000000000000aa0  0000000000000aa0  00000aa0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 11 .init         0000001b  0000000000001000  0000000000001000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .plt          00000110  0000000000001020  0000000000001020  00001020  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .plt.got      00000010  0000000000001130  0000000000001130  00001130  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .plt.sec      00000100  0000000000001140  0000000000001140  00001140  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 15 .text         00000886  0000000000001240  0000000000001240  00001240  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 16 .fini         0000000d  0000000000001ac8  0000000000001ac8  00001ac8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 17 .rodata       0000015c  0000000000002000  0000000000002000  00002000  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 18 .eh_frame_hdr 0000007c  000000000000215c  000000000000215c  0000215c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 19 .eh_frame     000001c4  00000000000021d8  00000000000021d8  000021d8  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 20 .init_array   00000008  0000000000003d40  0000000000003d40  00002d40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .fini_array   00000008  0000000000003d48  0000000000003d48  00002d48  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .dynamic      000001f0  0000000000003d50  0000000000003d50  00002d50  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .got          000000c0  0000000000003f40  0000000000003f40  00002f40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 24 .data         00000028  0000000000004000  0000000000004000  00003000  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+ 25 .bss          00000040  0000000000004040  0000000000004040  00003028  2**5
+                  ALLOC
+ 26 .comment      0000002b  0000000000000000  0000000000000000  00003028  2**0
+                  CONTENTS, READONLY
+ 27 .debug_aranges 00000030  0000000000000000  0000000000000000  00003053  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 28 .debug_info   00000817  0000000000000000  0000000000000000  00003083  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 29 .debug_abbrev 0000022a  0000000000000000  0000000000000000  0000389a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 30 .debug_line   000002c7  0000000000000000  0000000000000000  00003ac4  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 31 .debug_str    00000387  0000000000000000  0000000000000000  00003d8b  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 32 .debug_line_str 00000132  0000000000000000  0000000000000000  00004112  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ objdump -h wqueue[C[C[C[C[C[C[C[C[C[C[8Pnm[C[C[C[C[C[C[C[2Pmake -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -Bobjdump -h wqueue
+[?2004l
+wqueue:     file format elf64-x86-64
+
+Sections:
+Idx Name          Size      VMA               LMA               File off  Algn
+  0 .interp       0000001c  0000000000000318  0000000000000318  00000318  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.gnu.property 00000030  0000000000000338  0000000000000338  00000338  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .note.gnu.build-id 00000024  0000000000000368  0000000000000368  00000368  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .note.ABI-tag 00000020  000000000000038c  000000000000038c  0000038c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .gnu.hash     00000030  00000000000003b0  00000000000003b0  000003b0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynsym       00000240  00000000000003e0  00000000000003e0  000003e0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .dynstr       000000fa  0000000000000620  0000000000000620  00000620  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version  00000030  000000000000071a  000000000000071a  0000071a  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .gnu.version_r 00000030  0000000000000750  0000000000000750  00000750  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rela.dyn     00000120  0000000000000780  0000000000000780  00000780  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .rela.plt     00000180  00000000000008a0  00000000000008a0  000008a0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 11 .init         0000001b  0000000000001000  0000000000001000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .plt          00000110  0000000000001020  0000000000001020  00001020  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .plt.got      00000010  0000000000001130  0000000000001130  00001130  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .plt.sec      00000100  0000000000001140  0000000000001140  00001140  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 15 .text         00000886  0000000000001240  0000000000001240  00001240  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 16 .fini         0000000d  0000000000001ac8  0000000000001ac8  00001ac8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 17 .rodata       0000015c  0000000000002000  0000000000002000  00002000  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 18 .eh_frame_hdr 0000007c  000000000000215c  000000000000215c  0000215c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 19 .eh_frame     000001c4  00000000000021d8  00000000000021d8  000021d8  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 20 .init_array   00000008  0000000000003d40  0000000000003d40  00002d40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .fini_array   00000008  0000000000003d48  0000000000003d48  00002d48  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .dynamic      000001f0  0000000000003d50  0000000000003d50  00002d50  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .got          000000c0  0000000000003f40  0000000000003f40  00002f40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 24 .data         00000028  0000000000004000  0000000000004000  00003000  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+ 25 .bss          00000040  0000000000004040  0000000000004040  00003028  2**5
+                  ALLOC
+ 26 .comment      0000002b  0000000000000000  0000000000000000  00003028  2**0
+                  CONTENTS, READONLY
+ 27 .debug_aranges 00000030  0000000000000000  0000000000000000  00003053  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 28 .debug_info   00000817  0000000000000000  0000000000000000  00003083  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 29 .debug_abbrev 0000022a  0000000000000000  0000000000000000  0000389a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 30 .debug_line   000002c7  0000000000000000  0000000000000000  00003ac4  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 31 .debug_str    00000387  0000000000000000  0000000000000000  00003d8b  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 32 .debug_line_str 00000132  0000000000000000  0000000000000000  00004112  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ objdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -Bobjdump -h wqueue[C[C[C[C[C[C[C[C[C[C[8Pnm[C[C[C[C[C[C[C[8@objdump -h[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[10Pmake -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -Bobjdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -Bobjdump -h wqueue
+[?2004l
+wqueue:     file format elf64-x86-64
+
+Sections:
+Idx Name          Size      VMA               LMA               File off  Algn
+  0 .interp       0000001c  0000000000000318  0000000000000318  00000318  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.gnu.property 00000030  0000000000000338  0000000000000338  00000338  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .note.gnu.build-id 00000024  0000000000000368  0000000000000368  00000368  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .note.ABI-tag 00000020  000000000000038c  000000000000038c  0000038c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .gnu.hash     00000030  00000000000003b0  00000000000003b0  000003b0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynsym       00000240  00000000000003e0  00000000000003e0  000003e0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .dynstr       000000fa  0000000000000620  0000000000000620  00000620  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version  00000030  000000000000071a  000000000000071a  0000071a  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .gnu.version_r 00000030  0000000000000750  0000000000000750  00000750  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rela.dyn     00000120  0000000000000780  0000000000000780  00000780  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .rela.plt     00000180  00000000000008a0  00000000000008a0  000008a0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 11 .init         0000001b  0000000000001000  0000000000001000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .plt          00000110  0000000000001020  0000000000001020  00001020  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .plt.got      00000010  0000000000001130  0000000000001130  00001130  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .plt.sec      00000100  0000000000001140  0000000000001140  00001140  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 15 .text         00000886  0000000000001240  0000000000001240  00001240  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 16 .fini         0000000d  0000000000001ac8  0000000000001ac8  00001ac8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 17 .rodata       0000015c  0000000000002000  0000000000002000  00002000  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 18 .eh_frame_hdr 0000007c  000000000000215c  000000000000215c  0000215c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 19 .eh_frame     000001c4  00000000000021d8  00000000000021d8  000021d8  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 20 .init_array   00000008  0000000000003d40  0000000000003d40  00002d40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .fini_array   00000008  0000000000003d48  0000000000003d48  00002d48  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .dynamic      000001f0  0000000000003d50  0000000000003d50  00002d50  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .got          000000c0  0000000000003f40  0000000000003f40  00002f40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 24 .data         00000028  0000000000004000  0000000000004000  00003000  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+ 25 .bss          00000040  0000000000004040  0000000000004040  00003028  2**5
+                  ALLOC
+ 26 .comment      0000002b  0000000000000000  0000000000000000  00003028  2**0
+                  CONTENTS, READONLY
+ 27 .debug_aranges 00000030  0000000000000000  0000000000000000  00003053  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 28 .debug_info   00000817  0000000000000000  0000000000000000  00003083  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 29 .debug_abbrev 0000022a  0000000000000000  0000000000000000  0000389a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 30 .debug_line   000002c7  0000000000000000  0000000000000000  00003ac4  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 31 .debug_str    00000387  0000000000000000  0000000000000000  00003d8b  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 32 .debug_line_str 00000132  0000000000000000  0000000000000000  00004112  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ objdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue -rdynamic
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -Bobjdump -h wqueue
+[?2004l
+wqueue:     file format elf64-x86-64
+
+Sections:
+Idx Name          Size      VMA               LMA               File off  Algn
+  0 .interp       0000001c  0000000000000318  0000000000000318  00000318  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.gnu.property 00000030  0000000000000338  0000000000000338  00000338  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .note.gnu.build-id 00000024  0000000000000368  0000000000000368  00000368  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .note.ABI-tag 00000020  000000000000038c  000000000000038c  0000038c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .gnu.hash     0000006c  00000000000003b0  00000000000003b0  000003b0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynsym       00000378  0000000000000420  0000000000000420  00000420  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .dynstr       0000016e  0000000000000798  0000000000000798  00000798  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version  0000004a  0000000000000906  0000000000000906  00000906  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .gnu.version_r 00000030  0000000000000950  0000000000000950  00000950  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rela.dyn     00000120  0000000000000980  0000000000000980  00000980  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .rela.plt     00000180  0000000000000aa0  0000000000000aa0  00000aa0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 11 .init         0000001b  0000000000001000  0000000000001000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .plt          00000110  0000000000001020  0000000000001020  00001020  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .plt.got      00000010  0000000000001130  0000000000001130  00001130  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .plt.sec      00000100  0000000000001140  0000000000001140  00001140  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 15 .text         00000886  0000000000001240  0000000000001240  00001240  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 16 .fini         0000000d  0000000000001ac8  0000000000001ac8  00001ac8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 17 .rodata       0000015c  0000000000002000  0000000000002000  00002000  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 18 .eh_frame_hdr 0000007c  000000000000215c  000000000000215c  0000215c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 19 .eh_frame     000001c4  00000000000021d8  00000000000021d8  000021d8  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 20 .init_array   00000008  0000000000003d40  0000000000003d40  00002d40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .fini_array   00000008  0000000000003d48  0000000000003d48  00002d48  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .dynamic      000001f0  0000000000003d50  0000000000003d50  00002d50  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .got          000000c0  0000000000003f40  0000000000003f40  00002f40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 24 .data         00000028  0000000000004000  0000000000004000  00003000  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+ 25 .bss          00000040  0000000000004040  0000000000004040  00003028  2**5
+                  ALLOC
+ 26 .comment      0000002b  0000000000000000  0000000000000000  00003028  2**0
+                  CONTENTS, READONLY
+ 27 .debug_aranges 00000030  0000000000000000  0000000000000000  00003053  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 28 .debug_info   00000817  0000000000000000  0000000000000000  00003083  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 29 .debug_abbrev 0000022a  0000000000000000  0000000000000000  0000389a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 30 .debug_line   000002c7  0000000000000000  0000000000000000  00003ac4  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 31 .debug_str    00000387  0000000000000000  0000000000000000  00003d8b  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 32 .debug_line_str 00000132  0000000000000000  0000000000000000  00004112  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ objdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue -rdynamic
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c
+gcc wqueue.o -o wqueue
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -Bobjdump -h wqueue
+[?2004l
+wqueue:     file format elf64-x86-64
+
+Sections:
+Idx Name          Size      VMA               LMA               File off  Algn
+  0 .interp       0000001c  0000000000000318  0000000000000318  00000318  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.gnu.property 00000030  0000000000000338  0000000000000338  00000338  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .note.gnu.build-id 00000024  0000000000000368  0000000000000368  00000368  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .note.ABI-tag 00000020  000000000000038c  000000000000038c  0000038c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .gnu.hash     00000030  00000000000003b0  00000000000003b0  000003b0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynsym       00000240  00000000000003e0  00000000000003e0  000003e0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .dynstr       000000fa  0000000000000620  0000000000000620  00000620  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version  00000030  000000000000071a  000000000000071a  0000071a  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .gnu.version_r 00000030  0000000000000750  0000000000000750  00000750  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rela.dyn     00000120  0000000000000780  0000000000000780  00000780  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .rela.plt     00000180  00000000000008a0  00000000000008a0  000008a0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 11 .init         0000001b  0000000000001000  0000000000001000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .plt          00000110  0000000000001020  0000000000001020  00001020  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .plt.got      00000010  0000000000001130  0000000000001130  00001130  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .plt.sec      00000100  0000000000001140  0000000000001140  00001140  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 15 .text         00000886  0000000000001240  0000000000001240  00001240  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 16 .fini         0000000d  0000000000001ac8  0000000000001ac8  00001ac8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 17 .rodata       0000015c  0000000000002000  0000000000002000  00002000  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 18 .eh_frame_hdr 0000007c  000000000000215c  000000000000215c  0000215c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 19 .eh_frame     000001c4  00000000000021d8  00000000000021d8  000021d8  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 20 .init_array   00000008  0000000000003d40  0000000000003d40  00002d40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .fini_array   00000008  0000000000003d48  0000000000003d48  00002d48  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .dynamic      000001f0  0000000000003d50  0000000000003d50  00002d50  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .got          000000c0  0000000000003f40  0000000000003f40  00002f40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 24 .data         00000028  0000000000004000  0000000000004000  00003000  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+ 25 .bss          00000040  0000000000004040  0000000000004040  00003028  2**5
+                  ALLOC
+ 26 .comment      0000002b  0000000000000000  0000000000000000  00003028  2**0
+                  CONTENTS, READONLY
+ 27 .debug_aranges 00000030  0000000000000000  0000000000000000  00003053  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 28 .debug_info   00000817  0000000000000000  0000000000000000  00003083  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 29 .debug_abbrev 0000022a  0000000000000000  0000000000000000  0000389a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 30 .debug_line   000002c7  0000000000000000  0000000000000000  00003ac4  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 31 .debug_str    00000387  0000000000000000  0000000000000000  00003d8b  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 32 .debug_line_str 00000132  0000000000000000  0000000000000000  00004112  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ objdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -Bobjdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -B
+[?2004lgcc -c -g -Wall -std=c2x wqueue.c 
+gcc wqueue.o -o wqueue -rdynamic
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ make -Bobjdump -h wqueue
+[?2004l
+wqueue:     file format elf64-x86-64
+
+Sections:
+Idx Name          Size      VMA               LMA               File off  Algn
+  0 .interp       0000001c  0000000000000318  0000000000000318  00000318  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.gnu.property 00000030  0000000000000338  0000000000000338  00000338  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .note.gnu.build-id 00000024  0000000000000368  0000000000000368  00000368  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .note.ABI-tag 00000020  000000000000038c  000000000000038c  0000038c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .gnu.hash     0000006c  00000000000003b0  00000000000003b0  000003b0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynsym       00000378  0000000000000420  0000000000000420  00000420  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .dynstr       0000016e  0000000000000798  0000000000000798  00000798  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version  0000004a  0000000000000906  0000000000000906  00000906  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .gnu.version_r 00000030  0000000000000950  0000000000000950  00000950  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rela.dyn     00000120  0000000000000980  0000000000000980  00000980  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .rela.plt     00000180  0000000000000aa0  0000000000000aa0  00000aa0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 11 .init         0000001b  0000000000001000  0000000000001000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .plt          00000110  0000000000001020  0000000000001020  00001020  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .plt.got      00000010  0000000000001130  0000000000001130  00001130  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .plt.sec      00000100  0000000000001140  0000000000001140  00001140  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 15 .text         00000886  0000000000001240  0000000000001240  00001240  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 16 .fini         0000000d  0000000000001ac8  0000000000001ac8  00001ac8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 17 .rodata       0000015c  0000000000002000  0000000000002000  00002000  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 18 .eh_frame_hdr 0000007c  000000000000215c  000000000000215c  0000215c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 19 .eh_frame     000001c4  00000000000021d8  00000000000021d8  000021d8  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 20 .init_array   00000008  0000000000003d40  0000000000003d40  00002d40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .fini_array   00000008  0000000000003d48  0000000000003d48  00002d48  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .dynamic      000001f0  0000000000003d50  0000000000003d50  00002d50  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .got          000000c0  0000000000003f40  0000000000003f40  00002f40  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+ 24 .data         00000028  0000000000004000  0000000000004000  00003000  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+ 25 .bss          00000040  0000000000004040  0000000000004040  00003028  2**5
+                  ALLOC
+ 26 .comment      0000002b  0000000000000000  0000000000000000  00003028  2**0
+                  CONTENTS, READONLY
+ 27 .debug_aranges 00000030  0000000000000000  0000000000000000  00003053  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 28 .debug_info   00000817  0000000000000000  0000000000000000  00003083  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 29 .debug_abbrev 0000022a  0000000000000000  0000000000000000  0000389a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 30 .debug_line   000002c7  0000000000000000  0000000000000000  00003ac4  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 31 .debug_str    00000387  0000000000000000  0000000000000000  00003d8b  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 32 .debug_line_str 00000132  0000000000000000  0000000000000000  00004112  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ readelf -S .dynstr[K[K[Ksym
+[?2004lreadelf: Error: '.dynsym': No such file
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ readelf -S .dynsym[C[K[K[K[K[K[K[Kwqueue
+[?2004lThere are 37 section headers, starting at offset 0x4d58:
+
+Section Headers:
+  [Nr] Name              Type             Address           Offset
+       Size              EntSize          Flags  Link  Info  Align
+  [ 0]                   NULL             0000000000000000  00000000
+       0000000000000000  0000000000000000           0     0     0
+  [ 1] .interp           PROGBITS         0000000000000318  00000318
+       000000000000001c  0000000000000000   A       0     0     1
+  [ 2] .note.gnu.pr[...] NOTE             0000000000000338  00000338
+       0000000000000030  0000000000000000   A       0     0     8
+  [ 3] .note.gnu.bu[...] NOTE             0000000000000368  00000368
+       0000000000000024  0000000000000000   A       0     0     4
+  [ 4] .note.ABI-tag     NOTE             000000000000038c  0000038c
+       0000000000000020  0000000000000000   A       0     0     4
+  [ 5] .gnu.hash         GNU_HASH         00000000000003b0  000003b0
+       000000000000006c  0000000000000000   A       6     0     8
+  [ 6] .dynsym           DYNSYM           0000000000000420  00000420
+       0000000000000378  0000000000000018   A       7     1     8
+  [ 7] .dynstr           STRTAB           0000000000000798  00000798
+       000000000000016e  0000000000000000   A       0     0     1
+  [ 8] .gnu.version      VERSYM           0000000000000906  00000906
+       000000000000004a  0000000000000002   A       6     0     2
+  [ 9] .gnu.version_r    VERNEED          0000000000000950  00000950
+       0000000000000030  0000000000000000   A       7     1     8
+  [10] .rela.dyn         RELA             0000000000000980  00000980
+       0000000000000120  0000000000000018   A       6     0     8
+  [11] .rela.plt         RELA             0000000000000aa0  00000aa0
+       0000000000000180  0000000000000018  AI       6    24     8
+  [12] .init             PROGBITS         0000000000001000  00001000
+       000000000000001b  0000000000000000  AX       0     0     4
+  [13] .plt              PROGBITS         0000000000001020  00001020
+       0000000000000110  0000000000000010  AX       0     0     16
+  [14] .plt.got          PROGBITS         0000000000001130  00001130
+       0000000000000010  0000000000000010  AX       0     0     16
+  [15] .plt.sec          PROGBITS         0000000000001140  00001140
+       0000000000000100  0000000000000010  AX       0     0     16
+  [16] .text             PROGBITS         0000000000001240  00001240
+       0000000000000886  0000000000000000  AX       0     0     16
+  [17] .fini             PROGBITS         0000000000001ac8  00001ac8
+       000000000000000d  0000000000000000  AX       0     0     4
+  [18] .rodata           PROGBITS         0000000000002000  00002000
+       000000000000015c  0000000000000000   A       0     0     8
+  [19] .eh_frame_hdr     PROGBITS         000000000000215c  0000215c
+       000000000000007c  0000000000000000   A       0     0     4
+  [20] .eh_frame         PROGBITS         00000000000021d8  000021d8
+       00000000000001c4  0000000000000000   A       0     0     8
+  [21] .init_array       INIT_ARRAY       0000000000003d40  00002d40
+       0000000000000008  0000000000000008  WA       0     0     8
+  [22] .fini_array       FINI_ARRAY       0000000000003d48  00002d48
+       0000000000000008  0000000000000008  WA       0     0     8
+  [23] .dynamic          DYNAMIC          0000000000003d50  00002d50
+       00000000000001f0  0000000000000010  WA       7     0     8
+  [24] .got              PROGBITS         0000000000003f40  00002f40
+       00000000000000c0  0000000000000008  WA       0     0     8
+  [25] .data             PROGBITS         0000000000004000  00003000
+       0000000000000028  0000000000000000  WA       0     0     16
+  [26] .bss              NOBITS           0000000000004040  00003028
+       0000000000000040  0000000000000000  WA       0     0     32
+  [27] .comment          PROGBITS         0000000000000000  00003028
+       000000000000002b  0000000000000001  MS       0     0     1
+  [28] .debug_aranges    PROGBITS         0000000000000000  00003053
+       0000000000000030  0000000000000000           0     0     1
+  [29] .debug_info       PROGBITS         0000000000000000  00003083
+       0000000000000817  0000000000000000           0     0     1
+  [30] .debug_abbrev     PROGBITS         0000000000000000  0000389a
+       000000000000022a  0000000000000000           0     0     1
+  [31] .debug_line       PROGBITS         0000000000000000  00003ac4
+       00000000000002c7  0000000000000000           0     0     1
+  [32] .debug_str        PROGBITS         0000000000000000  00003d8b
+       0000000000000387  0000000000000001  MS       0     0     1
+  [33] .debug_line_str   PROGBITS         0000000000000000  00004112
+       0000000000000132  0000000000000001  MS       0     0     1
+  [34] .symtab           SYMTAB           0000000000000000  00004248
+       0000000000000618  0000000000000018          35    29     8
+  [35] .strtab           STRTAB           0000000000000000  00004860
+       0000000000000389  0000000000000000           0     0     1
+  [36] .shstrtab         STRTAB           0000000000000000  00004be9
+       000000000000016a  0000000000000000           0     0     1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), l (large), p (processor specific)
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ readelf -S wqueue.dynsym[C[C[C[C[C[1Pwqueue[C[C[C[C[C[C[C[C[C[C[1P wqueues wqueue
+[?2004l
+Symbol table '.dynsym' contains 37 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND d[...]@GLIBC_2.34 (2)
+     2: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND free@GLIBC_2.2.5 (3)
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+     4: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND _[...]@GLIBC_2.34 (2)
+     5: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_deregisterT[...]
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND puts@GLIBC_2.2.5 (3)
+     7: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+     8: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fgets@GLIBC_2.2.5 (3)
+     9: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+    10: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@GLIBC_2.34 (2)
+    11: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+    12: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND __gmon_start__
+    13: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+    15: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@GLIBC_2.34 (2)
+    16: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND exit@GLIBC_2.2.5 (3)
+    17: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+    18: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_registerTMC[...]
+    19: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+    20: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND d[...]@GLIBC_2.34 (2)
+    21: 0000000000004028     0 NOTYPE  GLOBAL DEFAULT   25 _edata
+    22: 0000000000004000     0 NOTYPE  GLOBAL DEFAULT   25 __data_start
+    23: 00000000000016ba    93 FUNC    GLOBAL DEFAULT   16 command_list
+    24: 0000000000004080     0 NOTYPE  GLOBAL DEFAULT   26 _end
+    25: 0000000000000000     0 FUNC    WEAK   DEFAULT  UND [...]@GLIBC_2.2.5 (3)
+    26: 0000000000004000     0 NOTYPE  WEAK   DEFAULT   25 data_start
+    27: 0000000000004040     8 OBJECT  GLOBAL DEFAULT   26 stdin@GLIBC_2.2.5 (3)
+    28: 0000000000001664    86 FUNC    GLOBAL DEFAULT   16 command_execute
+    29: 000000000000186d   231 FUNC    GLOBAL DEFAULT   16 leave_program
+    30: 0000000000002000     4 OBJECT  GLOBAL DEFAULT   18 _IO_stdin_used
+    31: 0000000000004010    24 OBJECT  GLOBAL DEFAULT   25 queue
+    32: 0000000000001240    38 FUNC    GLOBAL DEFAULT   16 _start
+    33: 0000000000004028     0 NOTYPE  GLOBAL DEFAULT   26 __bss_start
+    34: 0000000000001954   370 FUNC    GLOBAL DEFAULT   16 main
+    35: 0000000000004060     8 OBJECT  GLOBAL DEFAULT   26 [...]@GLIBC_2.2.5 (3)
+    36: 00000000000015f3   113 FUNC    GLOBAL DEFAULT   16 command_insert
+
+Symbol table '.symtab' contains 65 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS Scrt1.o
+     2: 000000000000038c    32 OBJECT  LOCAL  DEFAULT    4 __abi_tag
+     3: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS crtstuff.c
+     4: 0000000000001270     0 FUNC    LOCAL  DEFAULT   16 deregister_tm_clones
+     5: 00000000000012a0     0 FUNC    LOCAL  DEFAULT   16 register_tm_clones
+     6: 00000000000012e0     0 FUNC    LOCAL  DEFAULT   16 __do_global_dtors_aux
+     7: 0000000000004068     1 OBJECT  LOCAL  DEFAULT   26 completed.0
+     8: 0000000000003d48     0 OBJECT  LOCAL  DEFAULT   22 __do_global_dtor[...]
+     9: 0000000000001320     0 FUNC    LOCAL  DEFAULT   16 frame_dummy
+    10: 0000000000003d40     0 OBJECT  LOCAL  DEFAULT   21 __frame_dummy_in[...]
+    11: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS wqueue.c
+    12: 0000000000001329   221 FUNC    LOCAL  DEFAULT   16 user_insert
+    13: 0000000000001406   160 FUNC    LOCAL  DEFAULT   16 user_answer
+    14: 00000000000014a6   197 FUNC    LOCAL  DEFAULT   16 user_remove
+    15: 000000000000156b   136 FUNC    LOCAL  DEFAULT   16 user_print
+    16: 0000000000004070     8 OBJECT  LOCAL  DEFAULT   26 commands
+    17: 0000000000004078     8 OBJECT  LOCAL  DEFAULT   26 handle
+    18: 0000000000001717   342 FUNC    LOCAL  DEFAULT   16 command_new
+    19: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS crtstuff.c
+    20: 0000000000002398     0 OBJECT  LOCAL  DEFAULT   20 __FRAME_END__
+    21: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS 
+    22: 0000000000001ac8     0 FUNC    LOCAL  DEFAULT   17 _fini
+    23: 0000000000004008     0 OBJECT  LOCAL  DEFAULT   25 __dso_handle
+    24: 0000000000003d50     0 OBJECT  LOCAL  DEFAULT   23 _DYNAMIC
+    25: 000000000000215c     0 NOTYPE  LOCAL  DEFAULT   19 __GNU_EH_FRAME_HDR
+    26: 0000000000004028     0 OBJECT  LOCAL  DEFAULT   25 __TMC_END__
+    27: 0000000000003f40     0 OBJECT  LOCAL  DEFAULT   24 _GLOBAL_OFFSET_TABLE_
+    28: 0000000000001000     0 FUNC    LOCAL  DEFAULT   12 _init
+    29: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlerror@GLIBC_2.34
+    30: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND free@GLIBC_2.2.5
+    31: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND putchar@GLIBC_2.2.5
+    32: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __libc_start_mai[...]
+    33: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_deregisterT[...]
+    34: 0000000000004000     0 NOTYPE  WEAK   DEFAULT   25 data_start
+    35: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND puts@GLIBC_2.2.5
+    36: 0000000000004040     8 OBJECT  GLOBAL DEFAULT   26 stdin@GLIBC_2.2.5
+    37: 0000000000004028     0 NOTYPE  GLOBAL DEFAULT   25 _edata
+    38: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND printf@GLIBC_2.2.5
+    39: 00000000000015f3   113 FUNC    GLOBAL DEFAULT   16 command_insert
+    40: 0000000000001664    86 FUNC    GLOBAL DEFAULT   16 command_execute
+    41: 000000000000186d   231 FUNC    GLOBAL DEFAULT   16 leave_program
+    42: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fgets@GLIBC_2.2.5
+    43: 0000000000004000     0 NOTYPE  GLOBAL DEFAULT   25 __data_start
+    44: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@GLIBC_2.2.5
+    45: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@GLIBC_2.34
+    46: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@GLIBC_2.2.5
+    47: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND __gmon_start__
+    48: 0000000000002000     4 OBJECT  GLOBAL DEFAULT   18 _IO_stdin_used
+    49: 00000000000016ba    93 FUNC    GLOBAL DEFAULT   16 command_list
+    50: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND malloc@GLIBC_2.2.5
+    51: 0000000000004010    24 OBJECT  GLOBAL DEFAULT   25 queue
+    52: 0000000000004080     0 NOTYPE  GLOBAL DEFAULT   26 _end
+    53: 0000000000001240    38 FUNC    GLOBAL DEFAULT   16 _start
+    54: 0000000000004028     0 NOTYPE  GLOBAL DEFAULT   26 __bss_start
+    55: 0000000000001954   370 FUNC    GLOBAL DEFAULT   16 main
+    56: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtok@GLIBC_2.2.5
+    57: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@GLIBC_2.34
+    58: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND exit@GLIBC_2.2.5
+    59: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@GLIBC_2.2.5
+    60: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_registerTMC[...]
+    61: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strdup@GLIBC_2.2.5
+    62: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@GLIBC_2.34
+    63: 0000000000000000     0 FUNC    WEAK   DEFAULT  UND __cxa_finalize@G[...]
+    64: 0000000000004060     8 OBJECT  GLOBAL DEFAULT   26 stderr@GLIBC_2.2.5
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ [K]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ 
+[?2004l[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ readelf -s wqueueS[C[C[C[C[C[C[C.dynsym[C[C[C[C[C[C[C[C[C[C[1Pobjdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -Bobjdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -Bobjdump -h wqueue[C[C[C[C[C[C[C[C[C[C[10Pmake -B[K[K[K[K[K[K[Kwqu[K[K[K./wqueue 
+[?2004l> n Ana
+> n Luis	
+> l
+1: Ana
+2: Luis
+> c h
+n <nome> - Chegada de novo utente
+a        - Atender utente
+l        - Listar fila de espera
+d <nome> - Desistencia de utente
+c <libXXX.so> - Incorporar novo comando
+h        - Listar comandos existentes
+t        - Terminar
+> c li	bfind d.so
+> l h
+fVerificar se determinado utente está na fila
+n <nome> - Chegada de novo utente
+a        - Atender utente
+l        - Listar fila de espera
+d <nome> - Desistencia de utente
+c <libXXX.so> - Incorporar novo comando
+h        - Listar comandos existentes
+t        - Terminar
+> f xxx
+xxx não se encontra na fila
+> l
+1: Ana
+2: Luis
+> f Ana
+Ana encontra-se na fila
+> h
+fVerificar se determinado utente está na fila
+n <nome> - Chegada de novo utente
+a        - Atender utente
+l        - Listar fila de espera
+d <nome> - Desistencia de utente
+c <libXXX.so> - Incorporar novo comando
+h        - Listar comandos existentes
+t        - Terminar
+> h
+fVerificar se determinado utente está na fila
+n <nome> - Chegada de novo utente
+a        - Atender utente
+l        - Listar fila de espera
+d <nome> - Desistencia de utente
+c <libXXX.so> - Incorporar novo comando
+h        - Listar comandos existentes
+t        - Terminar
+> c libfind.so
+> h
+fVerificar se determinado utente está na fila
+fVerificar se determinado utente está na fila
+n <nome> - Chegada de novo utente
+a        - Atender utente
+l        - Listar fila de espera
+d <nome> - Desistencia de utente
+c <libXXX.so> - Incorporar novo comando
+h        - Listar comandos existentes
+t        - Terminar
+> ^[[A^[[B        c libfinf dx.so
+> h
+f        - Verificar se determinado utente está na fila
+fVerificar se determinado utente está na fila
+fVerificar se determinado utente está na fila
+n <nome> - Chegada de novo utente
+a        - Atender utente
+l        - Listar fila de espera
+d <nome> - Desistencia de utente
+c <libXXX.so> - Incorporar novo comando
+h        - Listar comandos existentes
+t        - Terminar
+> t
+[?2004h]0;ezequiel@ezequiel-NV41PZ: ~/Dropbox/disciplinas/psc/2526inv/psc_2526inv_repository_leic31n/251202_dl/wqueue[01;32mezequiel[00m$ exir[Kt
+[?2004lexit
+
+Script done on 2025-12-02 21:55:16+00:00 [COMMAND_EXIT_CODE="0"]
