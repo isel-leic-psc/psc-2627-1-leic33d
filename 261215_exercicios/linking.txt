@@ -1,0 +1,22 @@
+m1.c
+
+a - D
+b - B
+c - d
+d - T
+main - T
+e - U
+f - U
+
+m2.c
+
+a - t
+b - T
+f - b
+e - t
+
+
+$ gcc -c m1.c
+$ gcc -c m2.c
+
+$ nm m2.o
